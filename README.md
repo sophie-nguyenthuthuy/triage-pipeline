@@ -79,3 +79,4 @@ triage_pipeline/
 precision/recall/F1 + a confusion matrix into `eval_results` and `runs`. The
 dashboard's **Eval scores** tab trends these over time — so model or prompt
 changes are measurable before they hit prod.
+# triage-pipeline
